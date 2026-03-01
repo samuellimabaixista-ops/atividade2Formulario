@@ -1,0 +1,29 @@
+{
+  "name": "atividade2formulario",
+  "version": "1.0.0",
+  "description": "Atividade 2 - Desenvolvimento de uma aplicação WEB (usando express) que seja capaz de processar os dados de um formulário html",
+  "keywords": [
+    "POST",
+    "HTTP"
+  ],
+  "homepage": "https://github.com/samuellimabaixista-ops/atividade2Formulario#readme",
+  "bugs": {
+    "url": "https://github.com/samuellimabaixista-ops/atividade2Formulario/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/samuellimabaixista-ops/atividade2Formulario.git"
+  },
+  "license": "ISC",
+  "author": "Samuel Correia Lima",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "^5.2.1"
+  },
+  "devDependencies": {}
+}
